@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://carfromjapan.com/public/next-desktop/images/logo2x.png" width="120" alt="CAR FROM JAPAN logo">
+  <img src="./logo.png" width="120" alt="CAR FROM JAPAN logo">
 </p>
 
 # CAR FROM JAPAN
